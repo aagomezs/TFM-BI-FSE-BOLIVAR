@@ -69,7 +69,7 @@ El desarrollo del proyecto siguió la metodología **CRISP-DM**, organizada en l
 La solución de Business Intelligence implementada sigue un flujo metodológico basado en la integración, preparación, análisis y visualización de datos, permitiendo transformar la información operacional del Sistema de Información de Fondos de Servicios Educativos (SIFSE) en conocimiento útil para la toma de decisiones.
 
 <p align="center">
-  <img src="imagenes/arquitectura_sifse.png" width="900">
+  <img src="imagenes/Arquitectura BI.png" width="900">
 </p>
 
 El proceso comprende las siguientes etapas:
@@ -160,7 +160,7 @@ Presenta una visión consolidada del comportamiento financiero de las institucio
 Este dashboard proporciona una visión consolidada del comportamiento financiero...
 
 <p align="center">
-    <img src="imagenes/dashboard_Seguimiento Estrategico.png" width="950">
+    <img src="imagenes/Dashboard_Seguimiento Estratégico.png" width="950">
 </p
 
 ---
@@ -174,7 +174,7 @@ Permite analizar la evolución de los principales indicadores financieros entre 
 Permite analizar la evolución del índice de Ejecución por trimestres
 
 <p align="center">
-    <img src="imagenes/operacional.png" width="950">
+    <img src="imagenes/Dashboard_Operacional.png" width="950">
 </p>
 
 ---
@@ -194,7 +194,7 @@ Tipos de alertas implementadas:
 > **Objetivo:** apoyar el monitoreo preventivo y la priorización de acciones de seguimiento.
 
 <p align="center">
-    <img src="imagenes/dashboard_alertas.png" width="950">
+    <img src="imagenes/Dashboard_Alertas.png" width="950">
 </p>
 
 ---
@@ -208,7 +208,7 @@ Cada segmento representa un perfil financiero diferente que facilita el análisi
 > **Objetivo:** identificar perfiles de comportamiento y apoyar procesos de focalización institucional.
 
 <p align="center">
-    <img src="imagenes/dashboard_segmentacion.png" width="950">
+    <img src="imagenes/Dashboard_Segmentación.png" width="950">
 </p>
 
 ---
@@ -226,7 +226,7 @@ Incluye información relacionada con:
 > **Objetivo:** automatizar la clasificación de alertas presupuestales y fortalecer el monitoreo basado en evidencia.
 
 <p align="center">
-    <img src="imagenes/dashboard_predictivo.png" width="950">
+    <img src="imagenes/Dashboard_Predictivo.png" width="950">
 </p>
 
 ---
